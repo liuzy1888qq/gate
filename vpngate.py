@@ -59,19 +59,19 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 # 静态优选域名池（可用 EDGE_HOSTS 整体覆盖）
 DEFAULT_EDGE_HOSTS = [
     "xin.liuzy1888qq.cc.cd:443",
-    "www.mfyx.cn:443",
-    "cf.nyanya.moe:443",
-    "cf.877774.xyz:443",
-    "cdn.204910.best:443",
-    "cdn.ctn32.us.kg:443",
-    "p.etime.vip:443",
-    "cmcc.vvvv.ee:443",
-    "cfsaas.080112.xyz:443",
-    "cdn.aneko.ink:443",
-    "hk.cf.3666888.xyz:443",
-    "best.hzample.kdns.fr:443",
-    "ctsg.cfyx.aliyun.20237737.xyz:443",
-    "china-unicom.cname.cloudflare.468123.xyz:443",
+    "stores.staples.com:443",
+    "www.vmware.com:443",
+    "www.hypixel.net:443",
+    "linear.app:443",
+    "login.rockwellautomation.com:443",
+    "images.chesscomfiles.com:443",
+    "www.blibli.com:443",
+    "fbi.gov:443",
+    "m.iyf.tv:443",
+    "chrono24.com:443",
+    "www.udacity.com:443",
+    "www.akasantech.com:443",
+    "themeisle.com:443",
 ]
 
 DATA_CENTER_ORG_KEYWORDS = [
